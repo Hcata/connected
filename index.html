@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circular Defense - Prototype</title>
+    <link rel="stylesheet" href="./src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="start-menu">
+        <h1>CONNECTED</h1>
+        <div class="controls-list">
+            <p>⌨️ TECLA W: Alternar Ancla</p>
+            <p>⌨️ ESPACIO: Invertir Giro</p>
+        </div>
+        <br>
+        <button id="start-button">INICIAR JUEGO</button>
+    </div>
+
+    <div id="ui" style="display: none;">
+        <div class="stat" id="wave-display">WAVE: 1</div>
+        <div class="stat" id="score-display">SCORE: 0</div>
+    </div>
+
+    <div id="game-over">
+        <h1>GAME OVER</h1>
+        <p id="final-score">SCORE: 0</p>
+        <button id="restart-button">REINTENTAR</button>
+    </div>
+
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

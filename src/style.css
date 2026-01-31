@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #0a0a0c;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #fff;
+}
+
+#ui {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.stat {
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  opacity: 0.8;
+}
+
+.controls {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  opacity: 0.6;
+  line-height: 1.4;
+}
+
+.controls p {
+  margin: 5px 0;
+}
+
+#start-menu,
+#game-over {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  background: rgba(15, 15, 18, 0.95);
+  padding: 3rem;
+  border-radius: 20px;
+  border: 1px solid rgba(0, 255, 204, 0.3);
+  backdrop-filter: blur(15px);
+  z-index: 100;
+  min-width: 320px;
+  box-shadow: 0 0 40px rgba(0, 255, 204, 0.1);
+}
+
+#game-over {
+  display: none;
+  border-color: rgba(255, 77, 77, 0.3);
+  box-shadow: 0 0 40px rgba(255, 77, 77, 0.1);
+}
+
+h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin: 0 0 10px 0;
+  background: linear-gradient(45deg, #fff, #00ffcc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 4px;
+}
+
+#game-over h1 {
+  background: linear-gradient(45deg, #fff, #ff4d4d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+p {
+  opacity: 0.7;
+  margin-bottom: 2rem;
+}
+
+button {
+  background: #00ffcc;
+  color: #000;
+  border: none;
+  padding: 1rem 2.5rem;
+  font-size: 1rem;
+  font-weight: 900;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  box-shadow: 0 10px 20px rgba(0, 255, 204, 0.2);
+}
+
+button:hover {
+  transform: scale(1.05) translateY(-3px);
+  box-shadow: 0 15px 30px rgba(0, 255, 204, 0.4);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+#restart-button {
+  background: #ff4d4d;
+  box-shadow: 0 10px 20px rgba(255, 77, 77, 0.2);
+}
+
+#restart-button:hover {
+  box-shadow: 0 15px 30px rgba(255, 77, 77, 0.4);
+}
+
+.controls-list {
+  margin-bottom: 2.5rem;
+  font-size: 0.9rem;
+  text-align: center;
+  display: block;
+  opacity: 0.6;
+}
+
+.controls-list p {
+  margin: 5px 0;
+}
+
+canvas {
+  display: block;
+}
